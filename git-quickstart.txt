@@ -1,0 +1,5 @@
+Git quick start
+
+git status shows which files have been changed and their current state.
+git add stages selected changes so they are ready to be committed.
+git commit records the staged changes in the repository history.
